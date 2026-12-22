@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scrollvo – reklamy dla sklepów internetowych</title>
+<meta name="description" content="Grafiki 4:5 i krótkie wideo 9:16 do reklam na Facebooku, Instagramie i TikToku, zbudowane na reklamach, które działają u Twojej konkurencji. 3 darmowe próbki: kontakt@scrollvo.pl">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e0d0f;--ink:#f5f1ec;--soft:#a9a29b;--card:#18161a;--line:#2a272c;--acc:#ff5a2a;--acc2:#ffd23f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Impact,sans-serif;font-weight:900;font-stretch:80%;line-height:.98;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(36px,5.4vw,68px);margin-bottom:16px}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,112px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);max-width:60ch;font-size:17px;margin:0}
+html[data-l=en] [lang=pl],html[data-l=pl] [lang=en]{display:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:14px max(5vw,16px);position:sticky;top:0;z-index:20;background:rgba(14,13,15,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font:900 26px/1 Archivo,sans-serif;font-stretch:80%;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+.logo i{width:14px;height:22px;border-radius:4px;background:var(--acc);display:inline-block;box-shadow:6px 0 0 -2px var(--acc2)}
+nav a.l{text-decoration:none;color:var(--soft);font-weight:500}
+nav a.l:hover{color:var(--ink)}
+.lg{display:flex;border:1px solid var(--line);border-radius:99px;padding:3px}
+.lg button{font:600 14px Inter,sans-serif;border:0;background:none;color:var(--soft);padding:8px 14px;min-height:38px;border-radius:99px;cursor:pointer}
+.lg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:680px){nav a.l{display:none}}
+</style>
+<nav>
+  <a class="logo" href="#top"><i></i>Scrollvo</a>
+  <a class="l" href="#ideas"><span lang="en">Our method</span><span lang="pl">Metoda</span></a>
+  <a class="l" href="#work"><span lang="en">Examples</span><span lang="pl">Przykłady</span></a>
+  <a class="l" href="#how"><span lang="en">How it works</span><span lang="pl">Jak to działa</span></a>
+  <a class="l" href="#pricing"><span lang="en">Pricing</span><span lang="pl">Cennik</span></a>
+  <a class="l" href="#faq">FAQ</a>
+  <div class="lg" role="group" aria-label="Language"><button id="b-en" aria-pressed="true">EN</button><button id="b-pl" aria-pressed="false">PL</button></div>
+</nav>
+
+<style>
+.hero{position:relative;overflow:hidden;min-height:min(860px,92vh);display:flex;align-items:center}
+.wall{position:absolute;inset:-20% -10% -20% 35%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;transform:rotate(-8deg);opacity:.5;pointer-events:none}
+.col{display:flex;flex-direction:column;gap:16px;animation:drift 40s linear infinite}
+.col:nth-child(2n){animation-direction:reverse;animation-duration:52s}
+.col svg{width:100%;display:block;border-radius:14px}
+@keyframes drift{to{transform:translateY(-50%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 30%,rgba(14,13,15,.75) 55%,rgba(14,13,15,.2));pointer-events:none}
+.hgrid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,72px);align-items:center;width:100%}
+.hero h1{font-size:clamp(40px,5.6vw,80px);margin:0 0 22px}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.cta{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;background:var(--acc);color:#140a06;font-weight:600;font-size:17px;text-decoration:none;margin-top:28px}
+.cta:hover{background:#ff7448}
+.cta2{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;color:var(--ink);text-decoration:none;font-weight:500}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin:22px 0 0;padding:0;list-style:none;color:var(--soft);font-size:14px}
+.trust li::before{content:"✓ ";color:var(--acc);font-weight:700}
+.phone{justify-self:center;width:min(300px,100%);aspect-ratio:9/19;background:#000;border-radius:46px;padding:10px;box-shadow:0 0 0 2px #2b282e,0 40px 90px -20px rgba(255,90,42,.35);position:relative}
+.reel{position:relative;height:100%;border-radius:37px;overflow:hidden;background:#123d33}
+.reel .sc{position:absolute;inset:0;opacity:0;animation:sc 12s infinite}
+.reel .sc:nth-child(2){animation-delay:4s}.reel .sc:nth-child(3){animation-delay:8s}
+.reel svg{width:100%;height:100%;display:block}
+@keyframes sc{0%{opacity:0;transform:scale(1.08)}4%{opacity:1}30%{opacity:1;transform:scale(1)}34%,100%{opacity:0}}
+.ui{position:absolute;left:14px;right:14px;bottom:16px;z-index:3;color:#fff;font-size:12px}
+.ui b{display:block;font-size:13px}
+.bar{position:absolute;top:12px;left:14px;right:14px;height:3px;border-radius:3px;background:rgba(255,255,255,.3);z-index:3;overflow:hidden}
+.bar::after{content:"";display:block;height:100%;width:100%;background:#fff;transform-origin:left;animation:prog 12s linear infinite}
+@keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.tagv{position:absolute;top:26px;right:14px;z-index:3;background:rgba(0,0,0,.45);color:#fff;font-size:11px;padding:3px 8px;border-radius:99px}
+@media(max-width:820px){.hgrid{grid-template-columns:minmax(0,1fr)}.wall{inset:auto -30% -10% -30%;height:60%;opacity:.25}.phone{width:min(250px,72%)}.hero::after{background:linear-gradient(180deg,var(--bg) 45%,rgba(14,13,15,.6))}}
+</style>
+<header class="band hero" id="top">
+  <div class="wall" id="wall" aria-hidden="true"></div>
+  <div class="in hgrid">
+    <div>
+      <h1><span lang="en">Ads built on what <em>already works</em> for your competitors.</span><span lang="pl">Reklamy zbudowane na tym, co <em>już działa</em> u Twojej konkurencji.</span></h1>
+      <p class="lead"><span lang="en">We check the public ad library for the ads in your niche that have been running the longest – nobody pays for months for an ad that doesn't sell. Then, every month, we turn your own product photos into new static ads and short videos built on those formats.</span><span lang="pl">Sprawdzamy w publicznej Bibliotece reklam, które reklamy w Twojej branży lecą najdłużej – nikt nie płaci miesiącami za reklamę, która nie sprzedaje. Potem co miesiąc robimy z Twoich zdjęć produktów nowe grafiki i krótkie filmy oparte na tych formatach.</span></p>
+      <a class="cta" href="#contact"><span lang="en">Get 3 free samples</span><span lang="pl">Odbierz 3 darmowe próbki</span> →</a>
+      <a class="cta2" href="#ideas"><span lang="en">How we find ideas</span><span lang="pl">Skąd bierzemy pomysły</span></a>
+      <ul class="trust"><li><span lang="en">Free samples first</span><span lang="pl">Najpierw darmowe próbki</span></li><li><span lang="en">No calls, all in writing</span><span lang="pl">Bez telefonów, wszystko na piśmie</span></li><li><span lang="en">4:5 and 9:16 in every batch</span><span lang="pl">4:5 i 9:16 w każdej paczce</span></li></ul>
+    </div>
+    <div class="phone" aria-label="Phone playing a short video ad">
+      <div class="reel">
+        <div class="bar"></div><span class="tagv">0:12</span>
+        <div class="sc" id="s1"></div><div class="sc" id="s2"></div><div class="sc" id="s3"></div>
+        <div class="ui"><b>Mossa</b><span lang="en">Sponsored · Shop now</span><span lang="pl">Sponsorowane · Kup teraz</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.marq{background:var(--acc);color:#140a06;overflow:hidden;padding:14px 0;border-block:1px solid #000}
+.mq{display:flex;gap:40px;width:max-content;animation:mq 30s linear infinite;font:900 clamp(22px,3vw,34px)/1 Archivo,sans-serif;font-stretch:80%;text-transform:none;white-space:nowrap}
+.mq span::after{content:"✦";margin-left:40px;font-size:.6em;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="marq" aria-hidden="true"><div class="mq" id="mq"></div></div>
+
+<style>
+.ideas{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,80px);align-items:center}
+.isteps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:18px}
+.isteps li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:start}
+.isteps b{font:900 38px/1 Archivo,sans-serif;font-stretch:80%;color:var(--acc)}
+.isteps h3{font-size:24px;margin:2px 0 4px}
+.isteps p{margin:0;color:var(--soft)}
+.lib{justify-self:center;width:min(380px,100%);background:#fff;color:#1c1e21;border-radius:18px;padding:16px;box-shadow:0 30px 70px -30px rgba(255,90,42,.45);font-size:13px}
+.lib .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.lib .who{font-weight:700;font-size:14px}
+.lib .on{display:inline-flex;align-items:center;gap:6px;color:#16753a;font-weight:600}
+.lib .on::before{content:"";width:8px;height:8px;border-radius:50%;background:#16753a}
+.lib .meta{color:#5f6670;margin-top:4px}
+.lib .img{margin:12px 0;border-radius:10px;overflow:hidden}
+.lib .img svg{display:block;width:100%}
+.lib .weeks{display:inline-block;background:var(--acc);color:#140a06;font-weight:700;border-radius:99px;padding:6px 12px;font-size:13px}
+.libcap{font-size:12px;color:var(--soft);text-align:center;margin-top:10px}
+@media(max-width:820px){.ideas{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="ideas">
+  <div class="in ideas">
+    <div>
+      <h2><span lang="en">Your competitors already tested the ideas. We use the results.</span><span lang="pl">Konkurencja już przetestowała pomysły. My korzystamy z wyników.</span></h2>
+      <p class="lead"><span lang="en">Most creative services start from a blank page. We start from the ads that are still running after weeks in your niche.</span><span lang="pl">Większość usług zaczyna od pustej kartki. My zaczynamy od reklam, które w Twojej branży lecą od tygodni.</span></p>
+      <ol class="isteps">
+        <li><b>1</b><div><h3><span lang="en">Find the long-runners</span><span lang="pl">Szukamy długodystansowców</span></h3><p><span lang="en">In the public ad library we find competitor ads for your product type that have been live for 7+ weeks, including at least 4 videos.</span><span lang="pl">W publicznej Bibliotece reklam szukamy reklam konkurencji z Twojej branży, które lecą 7+ tygodni, w tym co najmniej 4 wideo.</span></p></div></li>
+        <li><b>2</b><div><h3><span lang="en">Take them apart</span><span lang="pl">Rozkładamy je na części</span></h3><p><span lang="en">Format, the hook in the first 2 seconds, pace of cuts, captions. We keep what they have in common.</span><span lang="pl">Format, hook z pierwszych 2 sekund, tempo cięć, napisy. Zostawiamy to, co się u nich powtarza.</span></p></div></li>
+        <li><b>3</b><div><h3><span lang="en">Build your versions</span><span lang="pl">Robimy Twoje wersje</span></h3><p><span lang="en">On your own photos, facts and prices from your shop. We borrow the format, never anyone's images, words or brand.</span><span lang="pl">Na Twoich zdjęciach, faktach i cenach z Twojego sklepu. Bierzemy format, nigdy cudzych zdjęć, tekstów ani marki.</span></p></div></li>
+      </ol>
+    </div>
+    <div>
+      <div class="lib" aria-label="Illustration of an ad library entry">
+        <div class="top"><span class="who"><span lang="en">A competitor in your niche</span><span lang="pl">Konkurent z Twojej branży</span></span><span class="on"><span lang="en">Active</span><span lang="pl">Aktywna</span></span></div>
+        <div class="meta"><span lang="en">Started running 14 Oct 2026 · 3 versions</span><span lang="pl">Emisja od 14.10.2026 · 3 wersje</span></div>
+        <div class="img" id="libad"></div>
+        <span class="weeks"><span lang="en">Running 10 weeks → worth studying</span><span lang="pl">Leci 10 tygodni → warto przeanalizować</span></span>
+      </div>
+      <p class="libcap"><span lang="en">Illustration. Real analyses name real advertisers and dates.</span><span lang="pl">Ilustracja. W prawdziwej analizie są konkretni reklamodawcy i daty.</span></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.fat{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:center;font-size:14px;color:var(--soft)}
+.track{height:44px;border-radius:10px;background:var(--card);overflow:hidden;display:flex}
+.track>span{display:flex;align-items:center;padding:0 10px;font-weight:600;color:#140a06;font-size:13px;white-space:nowrap;overflow:hidden}
+.old>span{background:#5c5560;color:var(--ink)}
+.new>span{background:var(--acc)}
+.new>span+span{background:var(--acc2)}
+.new>span+span+span{background:#ff9a73}
+@media(max-width:480px){.row{grid-template-columns:84px minmax(0,1fr)}.track>span{padding:0 6px;font-size:12px}}
+.cap{font-size:13px;color:var(--soft);margin-top:6px}
+@media(max-width:820px){.why{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band">
+  <div class="in why">
+    <div>
+      <h2><span lang="en">The same ad, again and again, stops working.</span><span lang="pl">Ta sama reklama w kółko przestaje działać.</span></h2>
+      <p class="lead"><span lang="en">Most small shops run a handful of creatives for months, because making new ones takes time. We fix exactly that: a steady supply of new angles, so you always have something fresh to test.</span><span lang="pl">Większość małych sklepów puszcza kilka tych samych kreacji przez miesiące, bo robienie nowych zajmuje czas. My rozwiązujemy dokładnie to: stały dopływ nowych pomysłów, żebyś zawsze miał co testować.</span></p>
+    </div>
+    <div class="fat">
+      <div class="row"><span lang="en">Without us</span><span lang="pl">Bez nas</span><div class="track old"><span style="width:100%"><span lang="en">1 ad · month 1 → month 6</span><span lang="pl">1 reklama · miesiąc 1 → 6</span></span></div></div>
+      <div class="row"><span lang="en">With Scrollvo</span><span lang="pl">Ze Scrollvo</span><div class="track new"><span style="width:34%"><span lang="en">Batch 1</span><span lang="pl">Paczka 1</span></span><span style="width:33%"><span lang="en">Batch 2</span><span lang="pl">Paczka 2</span></span><span style="width:33%"><span lang="en">Batch 3</span><span lang="pl">Paczka 3</span></span></div></div>
+      <p class="cap"><span lang="en">Each batch: new hooks, new visuals, feed and Reels/TikTok sizes.</span><span lang="pl">Każda paczka: nowe hooki, nowe grafiki, rozmiary pod feed i Reels/TikTok.</span></p>
+    </div>
+  </div>
+</section>
+
+<style>
+#work{background:#f5f1ec;color:#141214}
+#work .lead{color:#5b554f}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 22px}
+.tabs button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid #141214;background:none;color:#141214;cursor:pointer}
+.tabs button[aria-selected=true]{background:#141214;color:#f5f1ec}
+.board{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.62fr);gap:16px;align-items:end}
+.board figure{margin:0}
+.board svg{display:block;width:100%;border-radius:14px;box-shadow:0 18px 40px -22px rgba(0,0,0,.5)}
+.board figcaption{font-size:14px;margin-top:10px;color:#5b554f}
+.board figcaption b{color:#141214}
+.note{font-size:13px;color:#5b554f;margin-top:22px}
+@media(max-width:700px){.board{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.board figure:last-child{grid-column:span 2;max-width:60%;justify-self:center}}
+</style>
+<section class="band" id="work">
+  <div class="in">
+    <h2><span lang="en">One product. A new angle in every ad.</span><span lang="pl">Jeden produkt. Nowy kąt w każdej reklamie.</span></h2>
+    <p class="lead"><span lang="en">We don't just swap colours. Each ad tests a different reason to buy: the result, the ritual, the detail, the offer. Pick a brand to see a batch.</span><span lang="pl">Nie zmieniamy tylko kolorów. Każda reklama testuje inny powód zakupu: efekt, rytuał, detal, ofertę. Wybierz markę, żeby zobaczyć paczkę.</span></p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="board" id="board"></div>
+    <p class="note"><span lang="en">Concept work for fictional brands, made to show our style. Client work uses your real product photos.</span><span lang="pl">Projekty koncepcyjne dla wymyślonych marek, pokazujące nasz styl. Przy zleceniach pracujemy na prawdziwych zdjęciach Twoich produktów.</span></p>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.step b{display:block;font:900 64px/1 Archivo,sans-serif;font-stretch:80%;color:var(--acc)}
+.step h3{font-size:28px;margin:14px 0 8px}
+.step p{margin:0;color:var(--soft)}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="how">
+  <div class="in">
+    <h2><span lang="en">You send a link. We send ads.</span><span lang="pl">Wysyłasz link. Dostajesz reklamy.</span></h2>
+    <p class="lead"><span lang="en">Everything happens in writing. No calls, no long briefs.</span><span lang="pl">Wszystko na piśmie. Bez telefonów i długich briefów.</span></p>
+    <div class="steps">
+      <div class="step"><b>1</b><h3><span lang="en">Get 3 free samples</span><span lang="pl">Odbierz 3 darmowe próbki</span></h3><p><span lang="en">Send your shop link. Within 1–2 working days you get 3 static ads and a short video for one product, built on your competitors' long-running ads.</span><span lang="pl">Wyślij link do sklepu. W 1–2 dni robocze dostajesz 3 grafiki i krótkie wideo dla jednego produktu, oparte na najdłużej działających reklamach konkurencji.</span></p></div>
+      <div class="step"><b>2</b><h3><span lang="en">7-day pilot</span><span lang="pl">7-dniowy pilotaż</span></h3><p><span lang="en">8 static ads and 2 short videos, each in 4:5 for the feed and 9:16 for Reels, Stories and TikTok, with text kept clear of the app buttons.</span><span lang="pl">8 grafik i 2 krótkie wideo, każde w 4:5 do feedu i 9:16 do Reels, Stories i TikToka, z tekstem z dala od przycisków aplikacji.</span></p></div>
+      <div class="step"><b>3</b><h3><span lang="en">A new batch every month</span><span lang="pl">Co miesiąc nowa paczka</span></h3><p><span lang="en">You upload to Ads Manager or TikTok and add a trending sound from the app's library. Next month builds on what won.</span><span lang="pl">Wgrywasz do Ads Managera lub TikToka i dodajesz muzykę z biblioteki aplikacji. Kolejny miesiąc bazuje na tym, co wygrało.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.fitg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+.fitc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.fitc h3{font-size:26px}
+.fitc ul{margin:14px 0 0;padding:0;list-style:none;color:#d9d2cb}
+.fitc li{padding:8px 0 8px 28px;border-top:1px solid rgba(255,255,255,.08);position:relative}
+.fitc li::before{position:absolute;left:0;font-weight:700}
+.fitc.yes li::before{content:"✓";color:var(--acc)}
+.fitc.no li::before{content:"✕";color:var(--soft)}
+.cmpw{overflow-x:auto;margin-top:40px;border:1px solid var(--line);border-radius:22px}
+.cmp{width:100%;min-width:680px;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{padding:16px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.cmp thead th{color:var(--soft);font-weight:500;font-size:14px}
+.cmp tbody th{font-weight:600;white-space:nowrap}
+.cmp tr:last-child th,.cmp tr:last-child td{border-bottom:0}
+.cmp tr.us th,.cmp tr.us td{background:rgba(255,90,42,.14)}
+.cmp tr.us th{color:var(--acc)}
+.src{font-size:12px;color:var(--soft);margin-top:10px}
+@media(max-width:820px){.fitg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="fit">
+  <div class="in">
+    <h2><span lang="en">Who it's for</span><span lang="pl">Dla kogo jest Scrollvo</span></h2>
+    <div class="fitg">
+      <div class="fitc yes"><h3><span lang="en">A good fit</span><span lang="pl">Pasuje, jeśli</span></h3><ul>
+        <li><span lang="en">You run your own online shop and already advertise on Facebook, Instagram or TikTok</span><span lang="pl">Masz własny sklep internetowy i już reklamujesz się na Facebooku, Instagramie lub TikToku</span></li>
+        <li><span lang="en">The same few ads have been running for weeks or months</span><span lang="pl">Od tygodni lub miesięcy lecą te same kilka reklam</span></li>
+        <li><span lang="en">You have no time or designer to make new ones every month</span><span lang="pl">Nie masz czasu ani grafika, żeby co miesiąc robić nowe</span></li>
+      </ul></div>
+      <div class="fitc no"><h3><span lang="en">Not a fit</span><span lang="pl">Nie pasuje, jeśli</span></h3><ul>
+        <li><span lang="en">You don't run paid ads yet</span><span lang="pl">Jeszcze nie puszczasz płatnych reklam</span></li>
+        <li><span lang="en">You need campaign management or ad buying – we make the creatives, you or your agency run them</span><span lang="pl">Potrzebujesz prowadzenia kampanii – my robimy kreacje, kampanie prowadzisz Ty lub Twoja agencja</span></li>
+        <li><span lang="en">You need a studio photo or video shoot</span><span lang="pl">Potrzebujesz sesji zdjęciowej lub nagrań w studiu</span></li>
+      </ul></div>
+    </div>
+    <div class="cmpw"><table class="cmp">
+      <thead><tr><th></th><th><span lang="en">Cost</span><span lang="pl">Koszt</span></th><th><span lang="en">Who comes up with the ads</span><span lang="pl">Kto wymyśla reklamy</span></th><th><span lang="en">Work on your side</span><span lang="pl">Praca po Twojej stronie</span></th></tr></thead>
+      <tbody>
+        <tr><th><span lang="en">Freelance designer</span><span lang="pl">Grafik na zlecenie</span></th><td><span lang="en">Per ad, varies</span><span lang="pl">ok. 80–100 zł netto za grafikę</span></td><td><span lang="en">You, in the brief</span><span lang="pl">Ty, w briefie</span></td><td><span lang="en">Briefs, revisions, chasing deadlines</span><span lang="pl">Briefy, poprawki, pilnowanie terminów</span></td></tr>
+        <tr><th><span lang="en">UGC creator</span><span lang="pl">Twórca UGC</span></th><td><span lang="en">about €25–€60 per video</span><span lang="pl">ok. 25–60 € za wideo</span></td><td><span lang="en">You write the script</span><span lang="pl">Ty piszesz scenariusz</span></td><td><span lang="en">Script, sending the product, edits</span><span lang="pl">Scenariusz, wysyłka produktu, montaż</span></td></tr>
+        <tr><th><span lang="en">AI ad tool</span><span lang="pl">Narzędzie AI</span></th><td><span lang="en">from about $39/month</span><span lang="pl">od ok. 39 $/mies.</span></td><td><span lang="en">You, from templates</span><span lang="pl">Ty, z szablonów</span></td><td><span lang="en">You do everything yourself</span><span lang="pl">Robisz wszystko sam</span></td></tr>
+        <tr><th><span lang="en">Ads agency</span><span lang="pl">Agencja Meta Ads</span></th><td><span lang="en">often thousands per month, plus ad budget</span><span lang="pl">zwykle 1 200–3 000 zł/mies. + budżet reklamowy</span></td><td><span lang="en">The agency, next to running campaigns</span><span lang="pl">Agencja, przy okazji prowadzenia kampanii</span></td><td><span lang="en">Calls, approvals, account access</span><span lang="pl">Spotkania, akceptacje, dostęp do konta reklamowego</span></td></tr>
+        <tr class="us"><th>Scrollvo</th><td><span lang="en">€170 pilot, then from €244/month</span><span lang="pl">pilotaż 690 zł, potem od 990 zł/mies.</span></td><td><span lang="en">Us, from competitor ads that have run the longest</span><span lang="pl">My, na podstawie najdłużej działających reklam konkurencji</span></td><td><span lang="en">Send a link, upload the files</span><span lang="pl">Wysyłasz link, wgrywasz gotowe pliki</span></td></tr>
+      </tbody>
+    </table></div>
+    <p class="src"><span lang="en">Market prices from published price lists of AI ad tools, UGC marketplaces and agencies, December 2026.</span><span lang="pl">Ceny rynkowe z opublikowanych cenników polskich agencji Meta Ads, platform UGC i narzędzi AI, grudzień 2026.</span></p>
+  </div>
+</section>
+
+<style>
+#pricing{border-top:1px solid var(--line)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px;align-items:stretch}
+.plan{border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;background:var(--card)}
+.plan.hot{background:var(--acc);color:#140a06;border-color:var(--acc)}
+.plan.hot .per,.plan.hot li{color:#3a1708}
+.plan h3{font-size:30px}
+.price{font:900 56px/1 Archivo,sans-serif;font-stretch:80%;margin:18px 0 4px}
+.per{color:var(--soft);font-size:14px}
+.plan ul{list-style:none;padding:0;margin:20px 0 0;color:#d9d2cb}
+.plan li{padding:8px 0;border-top:1px solid rgba(255,255,255,.08)}
+.plan.hot li{border-color:rgba(0,0,0,.15)}
+.pnote{color:var(--soft);font-size:15px;margin:20px 0 0}
+.tag{align-self:flex-start;background:#140a06;color:var(--acc);font-size:13px;font-weight:600;border-radius:99px;padding:4px 12px;margin-bottom:14px}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="pricing">
+  <div class="in">
+    <h2><span lang="en">Try it once. Keep it if it works.</span><span lang="pl">Sprawdź raz. Zostań, jeśli działa.</span></h2>
+    <p class="lead"><span lang="en">First 3 free samples. Then one paid pilot, and a monthly plan you can cancel any month.</span><span lang="pl">Najpierw 3 darmowe próbki. Potem jeden płatny pilotaż i plan miesięczny, z którego rezygnujesz w dowolnym miesiącu.</span></p>
+    <div class="plans">
+      <div class="plan hot"><span class="tag"><span lang="en">Start here</span><span lang="pl">Zacznij tutaj</span></span><h3><span lang="en">Pilot</span><span lang="pl">Pilotaż</span></h3><div class="price"><span lang="en">€170</span><span lang="pl">690 zł</span></div><div class="per"><span lang="en">one-off · delivered in 7 days</span><span lang="pl">jednorazowo · gotowe w 7 dni</span></div><ul><li><span lang="en">8 static ads</span><span lang="pl">8 grafik reklamowych</span></li><li><span lang="en">2 short videos</span><span lang="pl">2 krótkie filmy</span></li><li><span lang="en">One product, every ad in 4:5 and 9:16</span><span lang="pl">Jeden produkt, każda reklama w 4:5 i 9:16</span></li></ul></div>
+      <div class="plan"><h3>Start</h3><div class="price"><span lang="en">€244</span><span lang="pl">990 zł</span></div><div class="per"><span lang="en">per month</span><span lang="pl">miesięcznie</span></div><ul><li><span lang="en">12 static ads</span><span lang="pl">12 grafik reklamowych</span></li><li><span lang="en">4 short videos</span><span lang="pl">4 krótkie filmy</span></li><li><span lang="en">Every ad in 4:5 and 9:16</span><span lang="pl">Każda reklama w 4:5 i 9:16</span></li></ul></div>
+      <div class="plan" id="growth"><h3>Growth</h3><div class="price"><span lang="en">€489</span><span lang="pl">1 990 zł</span></div><div class="per"><span lang="en">per month</span><span lang="pl">miesięcznie</span></div><ul><li><span lang="en">24 static ads</span><span lang="pl">24 grafiki reklamowe</span></li><li><span lang="en">8 short videos</span><span lang="pl">8 krótkich filmów</span></li><li><span lang="en">Every ad in 4:5 and 9:16</span><span lang="pl">Każda reklama w 4:5 i 9:16</span></li><li><span lang="en">Monthly results review and test plan</span><span lang="pl">Miesięczna analiza wyników i plan testów</span></li></ul></div>
+    </div>
+    <p class="pnote"><span lang="en">Every batch: 2 rounds of revisions included · full rights to use the ads · cancel any month · bank transfer, paid in advance.</span><span lang="pl">Każda paczka: 2 rundy poprawek w cenie · pełne prawo do używania reklam · rezygnujesz w dowolnym miesiącu · przelew z góry.</span></p>
+  </div>
+</section>
+
+<style>
+.faq{max-width:880px}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--acc);font-size:26px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--soft);margin:10px 0 0;max-width:70ch}
+</style>
+<section class="band" id="faq">
+  <div class="in faq">
+    <h2>FAQ</h2>
+    <details><summary><span lang="en">What do you need from me?</span><span lang="pl">Czego potrzebujecie ode mnie?</span></summary><p><span lang="en">Your shop link and the products you want to push. We work from the photos on your site; a few extra photos of the product in use help.</span><span lang="pl">Link do sklepu i produkty, które chcesz promować. Pracujemy na zdjęciach z Twojej strony; kilka dodatkowych zdjęć produktu w użyciu bardzo pomaga.</span></p></details>
+    <details><summary><span lang="en">How many revisions?</span><span lang="pl">Ile jest poprawek?</span></summary><p><span lang="en">2 rounds of revisions are included in every batch.</span><span lang="pl">W każdej paczce 2 rundy poprawek są w cenie.</span></p></details>
+    <details><summary><span lang="en">Who owns the ads?</span><span lang="pl">Do kogo należą reklamy?</span></summary><p><span lang="en">You do. Once paid, you can use them without limits in your ads, on your site and on social media.</span><span lang="pl">Do Ciebie. Po opłaceniu używasz ich bez ograniczeń: w reklamach, na stronie i w social mediach.</span></p></details>
+    <details><summary><span lang="en">Do you copy competitors' ads?</span><span lang="pl">Czy kopiujecie reklamy konkurencji?</span></summary><p><span lang="en">No. We borrow the format and the idea (for example before–after or an unboxing), never anyone's photos, text or brand. Every fact in your ads comes from your shop.</span><span lang="pl">Nie. Bierzemy format i pomysł (np. przed–po albo unboxing), nigdy cudzych zdjęć, tekstów ani marki. Każdy fakt w Twoich reklamach pochodzi z Twojego sklepu.</span></p></details>
+    <details><summary><span lang="en">Which formats do I get?</span><span lang="pl">Jakie formaty dostaję?</span></summary><p><span lang="en">Every ad in 4:5 for the Facebook and Instagram feed and 9:16 for Reels, Stories and TikTok, with text and product kept clear of the app buttons. Videos come without sound, so you can add a trending track from the app's library when publishing.</span><span lang="pl">Każda reklama w 4:5 do feedu Facebooka i Instagrama oraz 9:16 do Reels, Stories i TikToka, z tekstem i produktem z dala od przycisków aplikacji. Wideo są bez dźwięku – muzykę dodajesz przy publikacji z biblioteki aplikacji.</span></p></details>
+    <details><summary><span lang="en">Do you run my campaigns?</span><span lang="pl">Czy prowadzicie kampanie?</span></summary><p><span lang="en">No. We make the creatives; you or your agency upload and run them. Already have an agency? We work alongside it and never need access to your ad account.</span><span lang="pl">Nie. Robimy kreacje, a wgrywasz i prowadzisz je Ty lub Twoja agencja. Masz już agencję? Działamy obok niej i nie potrzebujemy dostępu do Twojego konta reklamowego.</span></p></details>
+    <details><summary><span lang="en">How do I pay?</span><span lang="pl">Jak płacę?</span></summary><p><span lang="en">By bank transfer, in advance. Work starts on the day the payment arrives, and you get an invoice.</span><span lang="pl">Przelewem, z góry. Praca rusza w dniu wpłaty, dostajesz rachunek.</span></p></details>
+    <details><summary><span lang="en">Do we need to talk on the phone?</span><span lang="pl">Czy musimy rozmawiać przez telefon?</span></summary><p><span lang="en">No. Everything happens by email, and we reply within one working day.</span><span lang="pl">Nie. Wszystko załatwiamy mailowo, odpowiadamy w ciągu jednego dnia roboczego.</span></p></details>
+  </div>
+</section>
+
+<style>
+.end{background:var(--acc);color:#140a06;text-align:center}
+.end h2{font-size:clamp(44px,8vw,110px)}
+.mail{display:inline-block;margin-top:18px;font:900 clamp(24px,4vw,44px)/1.1 Archivo,sans-serif;font-stretch:80%;color:#140a06;text-decoration:none;border-bottom:4px solid #140a06;overflow-wrap:anywhere}
+.end p{margin:16px auto 0;max-width:50ch;color:#3a1708}
+footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px}
+</style>
+<section class="band end" id="contact">
+  <h2><span lang="en">Want 3 free samples for your shop?</span><span lang="pl">Chcesz 3 darmowe próbki dla swojego sklepu?</span></h2>
+  <a class="mail" href="mailto:kontakt@scrollvo.pl">kontakt@scrollvo.pl</a>
+  <p><span lang="en">Send your shop link. We reply in writing within one working day.</span><span lang="pl">Wyślij link do sklepu. Odpowiadamy na piśmie w ciągu jednego dnia roboczego.</span></p>
+</section>
+<footer><div class="in">Scrollvo · Patrick Sobecki · kontakt@scrollvo.pl</div></footer>
+
+<script>
+{
+let uid=0;
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+// product renders: studio light from top-left, soft floor shadow
+const P={
+ serum:(id,c)=>`<defs><linearGradient id="g${id}" x1="0" x2="1"><stop offset="0" stop-color="${c[1]}"/><stop offset=".35" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[2]}"/></linearGradient><linearGradient id="k${id}" x1="0" x2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset=".4" stop-color="#111"/><stop offset="1" stop-color="#000"/></linearGradient></defs>
+  <ellipse cx="0" cy="150" rx="78" ry="12" fill="#000" opacity=".28"/>
+  <path d="M-48 -40q0-14 14-14h68q14 0 14 14v178q0 14-14 14h-68q-14 0-14-14z" fill="url(#g${id})"/>
+  <path d="M-40 -44q2-6 10-6h4v188h-4q-10 0-10-10z" fill="#fff" opacity=".28"/>
+  <rect x="30" y="-44" width="6" height="180" rx="3" fill="#fff" opacity=".12"/>
+  <rect x="-30" y="-110" width="60" height="58" rx="6" fill="url(#k${id})"/>
+  <path d="M-16 -178q16-10 32 0v68h-32z" fill="url(#k${id})"/><rect x="-12" y="-174" width="6" height="60" rx="3" fill="#fff" opacity=".18"/>
+  <rect x="-34" y="20" width="68" height="70" rx="3" fill="#f6f1ea"/><text x="0" y="48" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="13" fill="#222">MOSSA</text><text x="0" y="66" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" fill="#555">RENEW SERUM</text><rect x="-16" y="74" width="32" height="2" fill="#999"/>`,
+ candle:(id,c)=>`<defs><linearGradient id="g${id}" x1="0" x2="1"><stop offset="0" stop-color="${c[1]}"/><stop offset=".4" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[2]}"/></linearGradient><radialGradient id="f${id}" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#fff6c8"/><stop offset=".45" stop-color="#ffb43c"/><stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/></radialGradient><radialGradient id="h${id}"><stop offset="0" stop-color="#ffcc66" stop-opacity=".45"/><stop offset="1" stop-color="#ffcc66" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="0" cy="-70" r="120" fill="url(#h${id})"/>
+  <ellipse cx="0" cy="150" rx="104" ry="14" fill="#000" opacity=".3"/>
+  <path d="M-84 -20h168v150q0 22-22 22h-124q-22 0-22-22z" fill="url(#g${id})"/>
+  <path d="M-76 -14h14v156q-14-4-14-18z" fill="#fff" opacity=".2"/>
+  <ellipse cx="0" cy="-20" rx="84" ry="14" fill="#f3e2c6"/><ellipse cx="0" cy="-18" rx="72" ry="10" fill="#e9d2ad"/>
+  <rect x="-2" y="-46" width="4" height="26" fill="#2a2018"/>
+  <path d="M0 -112q22 30 0 66q-22-36 0-66z" fill="url(#f${id})"/>
+  <rect x="-50" y="40" width="100" height="56" rx="2" fill="#f6efe4"/><text x="0" y="66" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="16" fill="#2a2018">LUMO</text><text x="0" y="84" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" fill="#6b5a48">FIG &amp; CEDAR</text>`,
+ bowl:(id,c)=>`<defs><linearGradient id="g${id}" x1="0" x2="1"><stop offset="0" stop-color="${c[1]}"/><stop offset=".45" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[2]}"/></linearGradient><linearGradient id="w${id}" y2="1" x2="0"><stop offset="0" stop-color="#bfe3ff"/><stop offset="1" stop-color="#5aa8e8"/></linearGradient></defs>
+  <ellipse cx="0" cy="138" rx="140" ry="16" fill="#000" opacity=".28"/>
+  <path d="M-130 30h260l-26 92q-6 18-26 18h-156q-20 0-26-18z" fill="url(#g${id})"/>
+  <path d="M-118 40h30l-14 96q-10-4-14-14z" fill="#fff" opacity=".22"/>
+  <ellipse cx="0" cy="30" rx="130" ry="26" fill="#f4f4f2"/><ellipse cx="0" cy="33" rx="108" ry="18" fill="url(#w${id})"/>
+  <ellipse cx="-36" cy="28" rx="26" ry="4" fill="#fff" opacity=".7"/>
+  <rect x="-130" y="120" width="260" height="10" rx="5" fill="#1d1d1d" opacity=".55"/>
+  <text x="0" y="92" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="18" fill="#fff" opacity=".9">PAWLY</text>`
+};
+const brands={
+ mossa:{n:'Mossa',p:'serum',c:['#2f6b5b','#5c9c89','#1a3f35'],
+  ads:[
+   {bg:['#e6eee8','#cfded4'],fg:'#13241e',en:['Skin that drinks it in.','Try Mossa'],pl:['Skóra, która to pije.','Wypróbuj Mossę'],a:['Result','Efekt']},
+   {bg:['#1f4a3f','#0f2a23'],fg:'#f2efe8',en:['3 drops. Every night.','Shop now'],pl:['3 krople. Co wieczór.','Kup teraz'],a:['Ritual','Rytuał']},
+   {bg:['#f3d9c9','#e8b99f'],fg:'#2a1710',en:['Your 10 pm reset','Get yours'],pl:['Twój reset o 22:00','Zamów'],a:['Video 9:16','Wideo 9:16'],v:1}
+  ]},
+ lumo:{n:'Lumo',p:'candle',c:['#b9532a','#df8a5f','#7a3016'],
+  ads:[
+   {bg:['#2b211b','#120d0a'],fg:'#fbe9d6',en:['Your evening, slower.','Light it tonight'],pl:['Twój wieczór, wolniej.','Zapal dziś'],a:['Mood','Nastrój']},
+   {bg:['#fbe8d4','#f1cfae'],fg:'#2a1710',en:['40 hours. One jar.','See scents'],pl:['40 godzin. Jeden słoik.','Zobacz zapachy'],a:['Detail','Detal']},
+   {bg:['#5a2a17','#2a120a'],fg:'#fbe9d6',en:['Hand-poured in small batches','Shop'],pl:['Lane ręcznie, małe serie','Sklep'],a:['Video 9:16','Wideo 9:16'],v:1}
+  ]},
+ pawly:{n:'Pawly',p:'bowl',c:['#2b5cd6','#6a8ff0','#173a96'],
+  ads:[
+   {bg:['#ffe066','#ffc928'],fg:'#1b1a10',en:['No more puddles.','Shop the bowl'],pl:['Koniec z kałużami.','Zobacz miskę'],a:['Problem','Problem']},
+   {bg:['#dfe8ff','#bccdfa'],fg:'#0f1a3a',en:['The bowl that stays put.','Free delivery'],pl:['Miska, która stoi w miejscu.','Darmowa dostawa'],a:['Offer','Oferta']},
+   {bg:['#173a96','#0b1d4f'],fg:'#fff',en:['Tested by 1 very messy dog','Watch'],pl:['Testowane przez 1 bardzo niechlujnego psa','Zobacz'],a:['Video 9:16','Wideo 9:16'],v:1}
+  ]}
+};
+const wrap=(t,max)=>{const w=t.split(' '),out=[];let l='';for(const x of w){if((l+' '+x).trim().length>max){out.push(l.trim());l=x}else l+=' '+x}out.push(l.trim());return out};
+function ad(b,a,l,ratio){
+ const id=++uid,W=400,H=ratio==='9:16'?711:ratio==='4:5'?500:400,t=a[l],lines=wrap(t[0],ratio==='9:16'?12:14),fs=ratio==='9:16'?42:34;
+ const head=lines.map((s,i)=>`<text x="28" y="${70+i*fs*1.02}" font-family="Archivo,sans-serif" font-weight="900" font-stretch="80%" font-size="${fs}" fill="${a.fg}">${esc(s)}</text>`).join('');
+ const sc=ratio==='9:16'?1.25:ratio==='4:5'?1.05:.9,py=ratio==='9:16'?H*.6:H*.62;
+ const btnW=Math.max(130,t[1].length*9+44);
+ return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(b.n+' ad: '+t[0])}"><defs><linearGradient id="b${id}" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="${a.bg[0]}"/><stop offset="1" stop-color="${a.bg[1]}"/></linearGradient><radialGradient id="s${id}" cx=".3" cy=".2" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect width="${W}" height="${H}" fill="url(#b${id})"/><rect width="${W}" height="${H}" fill="url(#s${id})"/><path d="M0 ${py+120*sc} Q${W/2} ${py+100*sc} ${W} ${py+120*sc} V${H} H0z" fill="#000" opacity=".07"/>${head}<g transform="translate(${W*.58} ${py}) scale(${sc})">${P[b.p](id,b.c)}</g><rect x="28" y="${H-64}" width="${btnW}" height="40" rx="20" fill="${a.fg}"/><text x="${28+btnW/2}" y="${H-38}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="15" fill="${a.bg[1]}">${esc(t[1])}</text>${a.v?`<circle cx="${W-44}" cy="44" r="20" fill="#000" opacity=".35"/><path d="M${W-50} 34l18 10-18 10z" fill="#fff"/>`:''}</svg>`;
+}
+let L='en',cur='mossa';
+const keys=Object.keys(brands);
+function board(){
+ const b=brands[cur];
+ document.getElementById('board').innerHTML=b.ads.map((a,i)=>`<figure>${ad(b,a,L,a.v?'9:16':'4:5')}<figcaption><b>${esc(a.a[L==='en'?0:1])}</b> · ${a.v?'Reels, Stories, TikTok':'4:5 · feed'}</figcaption></figure>`).join('');
+ document.getElementById('tabs').innerHTML=keys.map(k=>`<button role="tab" id="t-${k}" aria-selected="${k===cur}" data-k="${k}">${esc(brands[k].n)}</button>`).join('');
+}
+function wall(){
+ const all=[];keys.forEach(k=>brands[k].ads.forEach((a,i)=>all.push(ad(brands[k],a,L,i%2?'9:16':'4:5'))));
+ const cols=[0,1,2,3].map(c=>{const items=all.filter((_,i)=>i%4===c).concat(all.filter((_,i)=>(i+1)%4===c));return `<div class="col">${items.join('')}${items.join('')}</div>`});
+ document.getElementById('wall').innerHTML=cols.join('');
+}
+function reel(){
+ const b=brands.mossa,c=b.c,txt={en:['Tired skin at 10 pm?','3 drops.','Wake up glowing.'],pl:['Zmęczona skóra o 22:00?','3 krople.','Rano promienna cera.']}[L];
+ const bgs=[['#2a5a4d','#0f2a23'],['#e6eee8','#bcd3c5'],['#f3d9c9','#e2a988']],fgs=['#fff','#13241e','#2a1710'];
+ [0,1,2].forEach(i=>{const id=++uid,lines=wrap(txt[i],12);document.getElementById('s'+(i+1)).innerHTML=`<svg viewBox="0 0 300 600" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="r${id}" y2="1" x2="0"><stop offset="0" stop-color="${bgs[i][0]}"/><stop offset="1" stop-color="${bgs[i][1]}"/></linearGradient></defs><rect width="300" height="600" fill="url(#r${id})"/>${lines.map((s,j)=>`<text x="150" y="${110+j*46}" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-stretch="80%" font-size="44" fill="${fgs[i]}">${esc(s)}</text>`).join('')}<g transform="translate(150 ${i===1?380:400}) scale(${i===1?1.35:1.05}) rotate(${i===2?-8:0})">${P.serum(id,c)}</g>${i===1?`<g fill="#fff" opacity=".9"><circle cx="210" cy="250" r="7"/><circle cx="226" cy="282" r="5"/><circle cx="214" cy="306" r="4"/></g>`:''}</svg>`});
+}
+function lib(){document.getElementById('libad').innerHTML=ad(brands.pawly,brands.pawly.ads[0],L,'4:5')}
+function marq(){
+ const w={en:['Ideas from competitor long-runners','Static ads','Short videos','4:5 · 9:16','Real product photos','No calls'],pl:['Pomysły z reklam konkurencji','Grafiki reklamowe','Krótkie filmy','4:5 · 9:16','Prawdziwe zdjęcia produktów','Bez telefonów']}[L];
+ const s=w.map(x=>`<span>${esc(x)}</span>`).join('');document.getElementById('mq').innerHTML=s+s;
+}
+function set(l){L=l;const r=document.documentElement;r.dataset.l=l;r.lang=l;
+ document.getElementById('b-en').setAttribute('aria-pressed',l==='en');document.getElementById('b-pl').setAttribute('aria-pressed',l==='pl');
+ board();wall();reel();marq();lib();try{localStorage.setItem('scrollvo-l',l)}catch(e){}}
+document.getElementById('b-en').addEventListener('click',()=>set('en'));
+document.getElementById('b-pl').addEventListener('click',()=>set('pl'));
+document.getElementById('tabs').addEventListener('click',e=>{const k=e.target.closest('button')?.dataset.k;if(k){cur=k;board()}});
+let s='en';try{s=localStorage.getItem('scrollvo-l')||((navigator.language||'').startsWith('pl')?'pl':'en')}catch(e){}
+set(s);
+}
+</script>
+</body>
+</html>
